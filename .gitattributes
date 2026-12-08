@@ -1,0 +1,2 @@
+# Preserve CRLF in both Git checkouts and source ZIPs for Windows CMD.
+*.cmd -text

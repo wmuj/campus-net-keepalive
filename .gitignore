@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.spec
+CampusNetKeepAlive.exe
+
+# Local settings, credentials, logs, and atomic-write staging files
+config.json
+*.dpapi
+*.jsonl
+stop
+config.json.*.tmp
+credentials.dpapi.*.tmp
+stop.*.tmp
+.keepalive-test-*/
